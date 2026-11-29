@@ -1,7 +1,5 @@
 <div align="center">
 
-  ${{\color{#C22F52}\texttt{i have to keep making it clear i am not fucking TCC}}}$
-  
 $\color{#E53D53}\text{I'll make}$ $\color{#D43652}\text{something}$ $\color{#C22F52}\text{for names}$ $\color{#B12851}\text{but for now call}$ $\color{#9F2150}\text{me,}$ <br>
 $\color{#E53D53}\text{HABIT,}$ $\color{#D43652}\text{cal (Calvin),}$ $\color{#C22F52}\text{tate,}$ $\color{#B12851}\text{simon}$ $\color{#9F2150}\text{or reese.}$
 
@@ -9,8 +7,7 @@ $\color{#E53D53}\text{HABIT,}$ $\color{#D43652}\text{cal (Calvin),}$ $\color{#C2
 
 <div align="center">
 
-
-<img width="400" height="400" alt="Untitled1641_20261116224633" src="https://github.com/user-attachments/assets/bd35b56f-04bc-4287-bdb1-637c1831b196" />
+<img width="400" height="400" alt="Untitled1641_20261116224633" src="https://github.com/user-attachments/assets/a1ab6e7a-ac85-4ff3-9433-d68808d2f87d" />
 
 
 
@@ -83,11 +80,12 @@ ${{\color{#9F2150}\texttt{offtab}}}$
       $\color{#E53D53}\text{the}$ $\color{#D43652}\text{walking}$ $\color{#B12851}\text{dead}$ <br>
       $\color{#E53D53}\text{Resident}$ $\color{#C22F52}\text{Evil}$ $\color{#9F2150}\text{(2026)}$ <br> 
       $\color{#E53D53}\text{zeroday}$ $\color{#9F2150}\text{(2003)}$ $\color{#9F2150}\text{(favorite)}$ <br>
+      $\color{#E53D53}\text{Elephant}$ $\color{#9F2150}\text{(2003)}$ <br>
       $\color{#E53D53}\text{Creep}$ $\color{#9F2150}\text{(2014)}$ <br>
       $\color{#C22F52}\text{Spree}$ <br>
       $\color{#E53D53}\text{Scary}$ $\color{#DF3B53}\text{Stories}$ $\color{#D43652}\text{to}$ $\color{#C22F52}\text{Tell}$ $\color{#B62A51}\text{in}$ $\color{#B12851}\text{the}$ $\color{#9F2150}\text{Dark}$ <br>
-      $\color{#E53D53}\text{wolfs}$ $\color{#9F2150}\text{(2024)}$ <br>
-      $\color{#E53D53}\text{Ha}$$\color{#D43652}\text{nn}$$\color{#C22F52}\text{ib}$$\color{#9F2150}\text{al}$ <br><br>
+      $\color{#C22F52}\text{Wolfs}$ <br>
+      $\color{#C22F52}\text{Hannibal}$ <br><br>
       $\color{#E53D53}\text{Web}$ $\color{#9F2150}\text{Series:}$ <br>
       $\color{#E53D53}\text{The}$ $\color{#D43652}\text{Mandela}$ $\color{#B12851}\text{Catalogue}$ $\color{#9F2150}\text{(favorite)}$ <br>
       $\color{#C22F52}\text{EverymanHYBRID}$ $\color{#9F2150}\text{(favorite)}$ <br><br>
