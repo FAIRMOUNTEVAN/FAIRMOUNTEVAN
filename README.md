@@ -79,7 +79,7 @@ ${{\color{#9F2150}\texttt{offtab}}}$
       $\color{#E53D53}\text{Scary}$ $\color{#DF3B53}\text{Stories}$ $\color{#D43652}\text{to}$ $\color{#C22F52}\text{Tell}$ $\color{#B62A51}\text{in}$ $\color{#B12851}\text{the}$ $\color{#9F2150}\text{Dark}$ <br>
       $\color{#C22F52}\text{Wolfs}$ <br>
       $\color{#C22F52}\text{Hannibal}$ <br>
-      $\color{#E53D53}\text{Super}\color{#C22F52}\text{nat}\color{#9F2150}\text{ural}$ <br><br>
+      $\color{#E53D53}\text{Supernatural}$ <br>
       $\color{#E53D53}\text{Web}$ $\color{#9F2150}\text{Series:}$ <br>
       $\color{#E53D53}\text{The}$ $\color{#D43652}\text{Mandela}$ $\color{#B12851}\text{Catalogue}$ $\color{#9F2150}\text{(favorite)}$ <br>
       $\color{#C22F52}\text{EverymanHYBRID}$ $\color{#9F2150}\text{(favorite)}$ <br><br>
