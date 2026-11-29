@@ -9,12 +9,6 @@ $\color{#E53D53}\text{HABIT,}$ $\color{#D43652}\text{cal (Calvin),}$ $\color{#C2
 
 <img width="400" height="400" alt="Untitled1641_20261116224633" src="https://github.com/user-attachments/assets/a1ab6e7a-ac85-4ff3-9433-d68808d2f87d" />
 
-
-
-
-
-
-
 <p>
 ${{\color{#E53D53}\texttt{he}}}$
 ${{\color{#CE3452}\texttt{him}}}$
@@ -84,7 +78,8 @@ ${{\color{#9F2150}\texttt{offtab}}}$
       $\color{#C22F52}\text{Spree}$ <br>
       $\color{#E53D53}\text{Scary}$ $\color{#DF3B53}\text{Stories}$ $\color{#D43652}\text{to}$ $\color{#C22F52}\text{Tell}$ $\color{#B62A51}\text{in}$ $\color{#B12851}\text{the}$ $\color{#9F2150}\text{Dark}$ <br>
       $\color{#C22F52}\text{Wolfs}$ <br>
-      $\color{#C22F52}\text{Hannibal}$ <br><br>
+      $\color{#C22F52}\text{Hannibal}$ <br>
+      $\color{#E53D53}\text{Super}\color{#C22F52}\text{nat}\color{#9F2150}\text{ural}$ <br><br>
       $\color{#E53D53}\text{Web}$ $\color{#9F2150}\text{Series:}$ <br>
       $\color{#E53D53}\text{The}$ $\color{#D43652}\text{Mandela}$ $\color{#B12851}\text{Catalogue}$ $\color{#9F2150}\text{(favorite)}$ <br>
       $\color{#C22F52}\text{EverymanHYBRID}$ $\color{#9F2150}\text{(favorite)}$ <br><br>
