@@ -80,6 +80,7 @@ ${{\color{#9F2150}\texttt{offtab}}}$
       $\color{#C22F52}\text{Wolfs}$ <br>
       $\color{#C22F52}\text{Hannibal}$ <br>
       $\color{#E53D53}\text{Supernatural}$ <br>
+      $\color{#E53D53}\text{Scream}$ $\color{#9F2150}\text{(1996)}$ <br>
       $\color{#E53D53}\text{Web}$ $\color{#9F2150}\text{Series:}$ <br>
       $\color{#E53D53}\text{The}$ $\color{#D43652}\text{Mandela}$ $\color{#B12851}\text{Catalogue}$ $\color{#9F2150}\text{(favorite)}$ <br>
       $\color{#C22F52}\text{EverymanHYBRID}$ $\color{#9F2150}\text{(favorite)}$ <br><br>
