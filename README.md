@@ -7,7 +7,7 @@ $\color{#E53D53}\text{HABIT,}$ $\color{#D43652}\text{cal (Calvin),}$ $\color{#C2
 
 <div align="center">
 
-<img width="400" height="400" alt="Untitled1641_20261116224633" src="https://github.com/user-attachments/assets/a1ab6e7a-ac85-4ff3-9433-d68808d2f87d" />
+<img width="400" height="400" alt="Untitled1641_20261116224633" src="https://github.com" />
 
 <p>
 ${{\color{#E53D53}\texttt{he}}}$
@@ -80,7 +80,7 @@ ${{\color{#9F2150}\texttt{offtab}}}$
       $\color{#C22F52}\text{Wolfs}$ <br>
       $\color{#C22F52}\text{Hannibal}$ <br>
       $\color{#E53D53}\text{Supernatural}$ <br>
-      $\color{#E53D53}\text{Scream}$ $\color{#9F2150}\text{(1996)}$ <br>
+      $\color{#E53D53}\text{Scream}$ $\color{#9F2150}\text{(1996)}$ <br><br>
       $\color{#E53D53}\text{Web}$ $\color{#9F2150}\text{Series:}$ <br>
       $\color{#E53D53}\text{The}$ $\color{#D43652}\text{Mandela}$ $\color{#B12851}\text{Catalogue}$ $\color{#9F2150}\text{(favorite)}$ <br>
       $\color{#C22F52}\text{EverymanHYBRID}$ $\color{#9F2150}\text{(favorite)}$ <br><br>
