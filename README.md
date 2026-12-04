@@ -7,7 +7,8 @@ $\color{#E53D53}\text{HABIT,}$ $\color{#D43652}\text{cal (Calvin),}$ $\color{#C2
 
 <div align="center">
 
-<img width="400" height="400" alt="Untitled1641_20261116225141" src="https://github.com/user-attachments/assets/e6890c9a-53c4-42c2-b48c-80d6d5d53952" />
+<img width="400" height="400" alt="Untitled1641_20261117050615" src="https://github.com/user-attachments/assets/130d7a9d-6982-4952-b96f-efb5fa5813e5" />
+
 
 
 <p>
