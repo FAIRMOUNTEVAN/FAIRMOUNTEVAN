@@ -66,13 +66,14 @@ $\color{#B47964}\text{Resident}$ $\color{#2D4339}\text{Evil}$ <br>
 $\color{#B47964}\text{No,}$ $\color{#926C59}\text{I’m}$ $\color{#715E4F}\text{Not}$ $\color{#4F5144}\text{a}$ $\color{#2D4339}\text{Human}$ <br><br>
 
 $\color{#B47964}\text{Others}$ <br><br>
-$\color{#B47964}\text{Supernatural}$ <br>
-$\color{#B47964}\text{Fight Club}$ <br>
+$\color{#715E4F}\text{Supernatural}$ <br>
+$\color{#B47964}\text{Fight}$ $\color{#2D4339}\text{Club}$ <br>
 $\color{#715E4F}\text{Hannibal}$ <br>
-$\color{#B47964}\text{Resident Evil}$ <br>
-$\color{#B47964}\text{American Horror Story}$ <br>
-$\color{#715E4F}\text{Zero Day 2003}$ <br>
-$\color{#B47964}\text{The Mandela Catalogue}$
+$\color{#B47964}\text{Resident}$ $\color{#2D4339}\text{Evil}$ <br>
+$\color{#B47964}\text{American}$ $\color{#715E4F}\text{Horror}$ $\color{#2D4339}\text{Story}$ <br>
+$\color{#B47964}\text{Zero}$ $\color{#715E4F}\text{Day}$ $\color{#2D4339}\text{2003}$ <br>
+$\color{#B47964}\text{The}$ $\color{#715E4F}\text{Mandela}$ $\color{#2D4339}\text{Catalogue}$ <br>
+$\color{#B47964}\text{Wolfs}$ $\color{#2D4339}\text{(2024)}$
 
 <br><br>
 
