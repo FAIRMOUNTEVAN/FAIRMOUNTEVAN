@@ -1,5 +1,7 @@
 <div align="center">
 
+$\color{#E53D53}\text{I'm}$ $\color{#D43652}\text{probably}$ $\color{#C22F52}\text{going to}$ $\color{#B12851}\text{remake}$ $\color{#9F2150}\text{this shit}$ <br><br>
+
 $\color{#E53D53}\text{I'll make}$ $\color{#D43652}\text{something}$ $\color{#C22F52}\text{for names}$ $\color{#B12851}\text{but for now call}$ $\color{#9F2150}\text{me,}$ <br>
 $\color{#E53D53}\text{HABIT,}$ $\color{#D43652}\text{cal (Calvin),}$ $\color{#C22F52}\text{tate,}$ $\color{#B12851}\text{or simon}$ <br>
 
@@ -7,7 +9,7 @@ $\color{#E53D53}\text{HABIT,}$ $\color{#D43652}\text{cal (Calvin),}$ $\color{#C2
 
 <div align="center">
 
-<img width="400" height="400" alt="Untitled1641_20261116224633" src="https://github.com/user-attachments/assets/a9435af8-fadf-4813-bfce-cb40f49417ec" />
+<img width="400" height="400" alt="Untitled1641_20261116224633" src="https://github.com" />
 
 
 
@@ -101,4 +103,3 @@ ${{\color{#9F2150}\texttt{offtab}}}$
 </details>
 
 </div>
-
