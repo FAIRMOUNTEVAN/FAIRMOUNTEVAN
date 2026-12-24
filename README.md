@@ -4,19 +4,29 @@
 
 <p>
 
-${\color{#B47964}\texttt{he}}$ ${\color{#715E4F}\texttt{/}}$ ${\color{#2D4339}\texttt{him}}$
+${{\color{#B47964}\texttt{he}}}$
+${{\color{#715E4F}\texttt{/}}}$
+${{\color{#2D4339}\texttt{him}}}$
 
 </p>
 
 <br>
 
 <details>
-<summary><img src="https://shields.io" alt="BYI" /></summary>
+<summary>
+
+$\color{#B47964}\text{BYI}$
+
+</summary>
 
 <br>
 
 <details>
-<summary><img src="https://shields.io" alt="important" /><img src="https://shields.io" alt="things" /></summary>
+<summary>
+
+$\color{#B47964}\text{important}$ $\color{#2D4339}\text{things}$
+
+</summary>
 
 <br>
 
@@ -39,7 +49,11 @@ $\color{#B47964}\text{just how I}$ $\color{#2D4339}\text{prefer to handle things
 <br>
 
 <details>
-<summary><img src="https://shields.io" alt="interests" /></summary>
+<summary>
+
+$\color{#B47964}\text{interests}$
+
+</summary>
 
 <br>
 
@@ -51,6 +65,7 @@ $\color{#715E4F}\text{POSTAL}$ <br>
 $\color{#B47964}\text{Resident}$ $\color{#2D4339}\text{Evil}$ <br>
 $\color{#B47964}\text{No,}$ $\color{#926C59}\text{I’m}$ $\color{#715E4F}\text{Not}$ $\color{#4F5144}\text{a}$ $\color{#2D4339}\text{Human}$ <br><br>
 
+$\color{#B47964}\text{Others}$ <br><br>
 $\color{#B47964}\text{Supernatural}$ <br>
 $\color{#B47964}\text{Fight Club}$ <br>
 $\color{#715E4F}\text{Hannibal}$ <br>
