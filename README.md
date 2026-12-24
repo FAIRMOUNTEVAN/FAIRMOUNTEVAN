@@ -24,12 +24,11 @@ ${{\color{#2D4339}\texttt{him}}}$
   <details>
     <summary>
 
-    $\color{#B47964}\text{important}$ $\color{#2D4339}\text{things}$
+   $\color{#B47964}\text{important}$ $\color{#2D4339}\text{things}$
 
-    </summary>
+   </summary>
 
-    <br>
-
+   <br>
     $\color{#B47964}\text{A little word}$ $\color{#926C59}\text{from yours truly.}$ $\color{#715E4F}\text{I don\textquotesingle t intentionally}$ $\color{#4F5144}\text{try to be}$ $\color{#2D4339}\text{rude, but I}$ <br>
     $\color{#B47964}\text{can be an}$ $\color{#926C59}\text{asshole sometimes.}$ $\color{#715E4F}\text{Just don\textquotesingle t assume}$ $\color{#4F5144}\text{you know me}$ $\color{#2D4339}\text{after a few}$ <br>
     $\color{#B47964}\text{interactions. I\textquotesingle m}$ $\color{#926C59}\text{probably not going}$ $\color{#715E4F}\text{to go out}$ $\color{#4F5144}\text{of my way}$ $\color{#2D4339}\text{to talk to}$ <br>
@@ -42,7 +41,7 @@ ${{\color{#2D4339}\texttt{him}}}$
     $\color{#B47964}\text{If I\textquotesingle ve got}$ $\color{#926C59}\text{a problem with}$ $\color{#715E4F}\text{you, I\textquotesingle ll just}$ $\color{#4F5144}\text{block you.}$ $\color{#2D4339}\text{Nothing personal,}$ <br>
     $\color{#B47964}\text{just how I}$ $\color{#2D4339}\text{prefer to handle things.}$
 
-    <br><br>
+   <br><br>
 
   </details>
 
@@ -51,12 +50,10 @@ ${{\color{#2D4339}\texttt{him}}}$
   <details>
     <summary>
 
-    $\color{#B47964}\text{interests}$
+   $\color{#B47964}\text{interests}$
 
-    </summary>
-
+   </summary>
     <br>
-
     $\color{#B47964}\text{Games}$ <br><br>
     $\color{#B47964}\text{Cry}$ $\color{#715E4F}\text{of}$ $\color{#2D4339}\text{Fear}$ <br>
     $\color{#B47964}\text{Hotline}$ $\color{#2D4339}\text{Miami}$ <br>
@@ -65,7 +62,7 @@ ${{\color{#2D4339}\texttt{him}}}$
     $\color{#B47964}\text{Resident}$ $\color{#2D4339}\text{Evil}$ <br>
     $\color{#B47964}\text{No,}$ $\color{#926C59}\text{I\textquotesingle m}$ $\color{#715E4F}\text{Not}$ $\color{#4F5144}\text{a}$ $\color{#2D4339}\text{Human}$ <br><br>
 
-    $\color{#B47964}\text{Supernatural}$ <br>
+  $\color{#B47964}\text{Supernatural}$ <br>
     $\color{#B47964}\text{Fight Club}$ <br>
     $\color{#715E4F}\text{Hannibal}$ <br>
     $\color{#B47964}\text{Resident Evil}$ <br>
@@ -73,7 +70,7 @@ ${{\color{#2D4339}\texttt{him}}}$
     $\color{#715E4F}\text{Zero Day 2003}$ <br>
     $\color{#B47964}\text{The Mandela Catalogue}$
 
-    <br><br>
+   <br><br>
 
   </details>
 
