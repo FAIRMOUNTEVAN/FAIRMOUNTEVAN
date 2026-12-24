@@ -1,78 +1,67 @@
 <div align="center">
 
-<img width="400" height="400" alt="IMG_2104" src="https://github.com/user-attachments/assets/e7e41bbc-9dd0-4305-9741-97fa705f3bea" />
+<img width="400" height="400" alt="IMG_2104" src="https://github.com" />
 
 <p>
 
-${{\color{#B47964}\texttt{he}}}$
-${{\color{#715E4F}\texttt{/}}}$
-${{\color{#2D4339}\texttt{him}}}$
+${\color{#B47964}\texttt{he}}$ ${\color{#715E4F}\texttt{/}}$ ${\color{#2D4339}\texttt{him}}$
 
 </p>
 
 <br>
 
 <details>
-  <summary>
+<summary>BYI</summary>
 
-  $\color{#B47964}\text{BYI}$
+<br>
 
-  </summary>
+<details>
+<summary>important things</summary>
 
-  <br>
+<br>
 
-  <details>
-    <summary>
+$\color{#B47964}\text{A little word}$ $\color{#926C59}\text{from yours truly.}$ $\color{#715E4F}\text{I don’t intentionally}$ $\color{#4F5144}\text{try to be}$ $\color{#2D4339}\text{rude, but I}$ <br>
+$\color{#B47964}\text{can be an}$ $\color{#926C59}\text{asshole sometimes.}$ $\color{#715E4F}\text{Just don’t assume}$ $\color{#4F5144}\text{you know me}$ $\color{#2D4339}\text{after a few}$ <br>
+$\color{#B47964}\text{interactions. I’m}$ $\color{#926C59}\text{probably not going}$ $\color{#715E4F}\text{to go out}$ $\color{#4F5144}\text{of my way}$ $\color{#2D4339}\text{to talk to}$ <br>
+$\color{#B47964}\text{people I’ve}$ $\color{#926C59}\text{never met, since}$ $\color{#715E4F}\text{I usually prefer}$ $\color{#4F5144}\text{hanging around}$ $\color{#2D4339}\text{with my friends}$ <br>
+$\color{#B47964}\text{or just keeping}$ $\color{#926C59}\text{to myself. Whether}$ $\color{#715E4F}\text{you decide to}$ $\color{#4F5144}\text{interact with me}$ $\color{#2D4339}\text{is entirely up}$ <br>
+$\color{#B47964}\text{to you. If}$ $\color{#926C59}\text{we get along,}$ $\color{#715E4F}\text{great; if not,}$ $\color{#4F5144}\text{that’s fine too.}$ $\color{#2D4339}\text{I might take}$ <br>
+$\color{#B47964}\text{a while to}$ $\color{#926C59}\text{respond, so don’t}$ $\color{#715E4F}\text{take it personally.}$ $\color{#4F5144}\text{I’m not on}$ $\color{#2D4339}\text{tab all the time.}$ <br>
+$\color{#B47964}\text{I’d recommend}$ $\color{#926C59}\text{that people who}$ $\color{#715E4F}\text{are easily bothered}$ $\color{#4F5144}\text{interact with a}$ $\color{#2D4339}\text{little caution.}$ <br>
+$\color{#B47964}\text{I block freely}$ $\color{#926C59}\text{and don’t feel}$ $\color{#715E4F}\text{the need to}$ $\color{#4F5144}\text{explain myself}$ $\color{#2D4339}\text{when I do.}$ <br>
+$\color{#B47964}\text{If I’ve got}$ $\color{#926C59}\text{a problem with}$ $\color{#715E4F}\text{you, I’ll just}$ $\color{#4F5144}\text{block you.}$ $\color{#2D4339}\text{Nothing personal,}$ <br>
+$\color{#B47964}\text{just how I}$ $\color{#2D4339}\text{prefer to handle things.}$
 
-   $\color{#B47964}\text{important}$ $\color{#2D4339}\text{things}$
+<br><br>
 
-   </summary>
+</details>
 
-   <br>
-    $\color{#B47964}\text{A little word}$ $\color{#926C59}\text{from yours truly.}$ $\color{#715E4F}\text{I don\textquotesingle t intentionally}$ $\color{#4F5144}\text{try to be}$ $\color{#2D4339}\text{rude, but I}$ <br>
-    $\color{#B47964}\text{can be an}$ $\color{#926C59}\text{asshole sometimes.}$ $\color{#715E4F}\text{Just don\textquotesingle t assume}$ $\color{#4F5144}\text{you know me}$ $\color{#2D4339}\text{after a few}$ <br>
-    $\color{#B47964}\text{interactions. I\textquotesingle m}$ $\color{#926C59}\text{probably not going}$ $\color{#715E4F}\text{to go out}$ $\color{#4F5144}\text{of my way}$ $\color{#2D4339}\text{to talk to}$ <br>
-    $\color{#B47964}\text{people I\textquotesingle ve}$ $\color{#926C59}\text{never met, since}$ $\color{#715E4F}\text{I usually prefer}$ $\color{#4F5144}\text{hanging around}$ $\color{#2D4339}\text{with my friends}$ <br>
-    $\color{#B47964}\text{or just keeping}$ $\color{#926C59}\text{to myself. Whether}$ $\color{#715E4F}\text{you decide to}$ $\color{#4F5144}\text{interact with me}$ $\color{#2D4339}\text{is entirely up}$ <br>
-    $\color{#B47964}\text{to you. If}$ $\color{#926C59}\text{we get along,}$ $\color{#715E4F}\text{great; if not,}$ $\color{#4F5144}\text{that\textquotesingle s fine too.}$ $\color{#2D4339}\text{I might take}$ <br>
-    $\color{#B47964}\text{a while to}$ $\color{#926C59}\text{respond, so don\textquotesingle t}$ $\color{#715E4F}\text{take it personally.}$ $\color{#4F5144}\text{I\textquotesingle m not on}$ $\color{#2D4339}\text{tab all the time.}$ <br>
-    $\color{#B47964}\text{I\textquotesingle d recommend}$ $\color{#926C59}\text{that people who}$ $\color{#715E4F}\text{are easily bothered}$ $\color{#4F5144}\text{interact with a}$ $\color{#2D4339}\text{little caution.}$ <br>
-    $\color{#B47964}\text{I block freely}$ $\color{#926C59}\text{and don\textquotesingle t feel}$ $\color{#715E4F}\text{the need to}$ $\color{#4F5144}\text{explain myself}$ $\color{#2D4339}\text{when I do.}$ <br>
-    $\color{#B47964}\text{If I\textquotesingle ve got}$ $\color{#926C59}\text{a problem with}$ $\color{#715E4F}\text{you, I\textquotesingle ll just}$ $\color{#4F5144}\text{block you.}$ $\color{#2D4339}\text{Nothing personal,}$ <br>
-    $\color{#B47964}\text{just how I}$ $\color{#2D4339}\text{prefer to handle things.}$
+<br>
 
-   <br><br>
+<details>
+<summary>interests</summary>
 
-  </details>
+<br>
 
-  <br>
+$\color{#B47964}\text{Games}$ <br><br>
+$\color{#B47964}\text{Cry}$ $\color{#715E4F}\text{of}$ $\color{#2D4339}\text{Fear}$ <br>
+$\color{#B47964}\text{Hotline}$ $\color{#2D4339}\text{Miami}$ <br>
+$\color{#B47964}\text{DOOM}$ $\color{#2D4339}\text{(1993)}$ <br>
+$\color{#715E4F}\text{POSTAL}$ <br>
+$\color{#B47964}\text{Resident}$ $\color{#2D4339}\text{Evil}$ <br>
+$\color{#B47964}\text{No,}$ $\color{#926C59}\text{I’m}$ $\color{#715E4F}\text{Not}$ $\color{#4F5144}\text{a}$ $\color{#2D4339}\text{Human}$ <br><br>
 
-  <details>
-    <summary>
+$\color{#B47964}\text{Supernatural}$ <br>
+$\color{#B47964}\text{Fight Club}$ <br>
+$\color{#715E4F}\text{Hannibal}$ <br>
+$\color{#B47964}\text{Resident Evil}$ <br>
+$\color{#B47964}\text{American Horror Story}$ <br>
+$\color{#715E4F}\text{Zero Day 2003}$ <br>
+$\color{#B47964}\text{The Mandela Catalogue}$
 
-   $\color{#B47964}\text{interests}$
+<br><br>
 
-   </summary>
-    <br>
-    $\color{#B47964}\text{Games}$ <br><br>
-    $\color{#B47964}\text{Cry}$ $\color{#715E4F}\text{of}$ $\color{#2D4339}\text{Fear}$ <br>
-    $\color{#B47964}\text{Hotline}$ $\color{#2D4339}\text{Miami}$ <br>
-    $\color{#B47964}\text{DOOM}$ $\color{#2D4339}\text{(1993)}$ <br>
-    $\color{#715E4F}\text{POSTAL}$ <br>
-    $\color{#B47964}\text{Resident}$ $\color{#2D4339}\text{Evil}$ <br>
-    $\color{#B47964}\text{No,}$ $\color{#926C59}\text{I\textquotesingle m}$ $\color{#715E4F}\text{Not}$ $\color{#4F5144}\text{a}$ $\color{#2D4339}\text{Human}$ <br><br>
-
-  $\color{#B47964}\text{Supernatural}$ <br>
-    $\color{#B47964}\text{Fight Club}$ <br>
-    $\color{#715E4F}\text{Hannibal}$ <br>
-    $\color{#B47964}\text{Resident Evil}$ <br>
-    $\color{#B47964}\text{American Horror Story}$ <br>
-    $\color{#715E4F}\text{Zero Day 2003}$ <br>
-    $\color{#B47964}\text{The Mandela Catalogue}$
-
-   <br><br>
-
-  </details>
+</details>
 
 </details>
 
