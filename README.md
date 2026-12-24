@@ -36,7 +36,7 @@ $\color{#B47964}\text{can be an}$ $\color{#926C59}\text{asshole sometimes.}$ $\c
 $\color{#B47964}\text{interactions. I'm}$ $\color{#926C59}\text{probably not going}$ $\color{#715E4F}\text{to go out}$ $\color{#4F5144}\text{of my way}$ $\color{#2D4339}\text{to talk to}$ <br>
 $\color{#B47964}\text{people I've}$ $\color{#926C59}\text{never met, since}$ $\color{#715E4F}\text{I usually prefer}$ $\color{#4F5144}\text{hanging around}$ $\color{#2D4339}\text{with my friends}$ <br>
 $\color{#B47964}\text{or just keeping}$ $\color{#926C59}\text{to myself. Whether}$ $\color{#715E4F}\text{you decide to}$ $\color{#4F5144}\text{interact with me}$ $\color{#2D4339}\text{is entirely up}$ <br>
-$\color{#B47964}\text{to you. If}$ $\color{#926C59}\text{we get along,}$ $\color{#715E4F}\text{great; if not,}$ $\color{#4F5144}\text{that's fine too.}$ $\color{#2D4339}\text{I might take}$ <br>
+$\color{#B47964}\text{to you. If}$ $\color{#926C59}\text{we get along,}$ $\color{#715E4F}\text{great if not,}$ $\color{#4F5144}\text{that's fine too.}$ $\color{#2D4339}\text{I might take}$ <br>
 $\color{#B47964}\text{a while to}$ $\color{#926C59}\text{respond, so don't}$ $\color{#715E4F}\text{take it personally.}$ $\color{#4F5144}\text{I'm not on}$ $\color{#2D4339}\text{tab all the time.}$ <br>
 $\color{#B47964}\text{I'd recommend}$ $\color{#926C59}\text{that people who}$ $\color{#715E4F}\text{are easily bothered}$ $\color{#4F5144}\text{interact with a}$ $\color{#2D4339}\text{little caution.}$ <br>
 $\color{#B47964}\text{I block freely}$ $\color{#926C59}\text{and don't feel}$ $\color{#715E4F}\text{the need to}$ $\color{#4F5144}\text{explain myself}$ $\color{#2D4339}\text{when I do.}$ <br>
