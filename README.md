@@ -58,22 +58,25 @@ $\color{#B47964}\text{interests}$
 <br>
 
 $\color{#B47964}\text{Games}$ <br><br>
-$\color{#B47964}\text{Cry}$ $\color{#715E4F}\text{of}$ $\color{#2D4339}\text{Fear}$ <br>
-$\color{#B47964}\text{Hotline}$ $\color{#2D4339}\text{Miami}$ <br>
-$\color{#B47964}\text{DOOM}$ $\color{#2D4339}\text{(1993)}$ <br>
 $\color{#715E4F}\text{POSTAL}$ <br>
+$\color{#B47964}\text{Cry}$ $\color{#715E4F}\text{of}$ $\color{#2D4339}\text{Fear}$ <br>
+$\color{#B47964}\text{DOOM}$ $\color{#2D4339}\text{(1993)}$ <br>
+$\color{#B47964}\text{Hotline}$ $\color{#2D4339}\text{Miami}$ <br>
 $\color{#B47964}\text{Resident}$ $\color{#2D4339}\text{Evil}$ <br>
 $\color{#B47964}\text{No,}$ $\color{#926C59}\text{I’m}$ $\color{#715E4F}\text{Not}$ $\color{#4F5144}\text{a}$ $\color{#2D4339}\text{Human}$ <br><br>
 
 $\color{#B47964}\text{Others}$ <br><br>
+$\color{#715E4F}\text{Hannibal}$ <br>
 $\color{#715E4F}\text{Supernatural}$ <br>
 $\color{#B47964}\text{Fight}$ $\color{#2D4339}\text{Club}$ <br>
-$\color{#715E4F}\text{Hannibal}$ <br>
+$\color{#B47964}\text{Wolfs}$ $\color{#2D4339}\text{(2024)}$ <br>
 $\color{#B47964}\text{Resident}$ $\color{#2D4339}\text{Evil}$ <br>
-$\color{#B47964}\text{American}$ $\color{#715E4F}\text{Horror}$ $\color{#2D4339}\text{Story}$ <br>
 $\color{#B47964}\text{Zero}$ $\color{#715E4F}\text{Day}$ $\color{#2D4339}\text{2003}$ <br>
+$\color{#B47964}\text{The}$ $\color{#715E4F}\text{Walking}$ $\color{#2D4339}\text{Dead}$ <br>
+$\color{#B47964}\text{Natural}$ $\color{#715E4F}\text{Born}$ $\color{#2D4339}\text{Killers}$ <br>
+$\color{#B47964}\text{American}$ $\color{#715E4F}\text{Horror}$ $\color{#2D4339}\text{Story}$ <br>
 $\color{#B47964}\text{The}$ $\color{#715E4F}\text{Mandela}$ $\color{#2D4339}\text{Catalogue}$ <br>
-$\color{#B47964}\text{Wolfs}$ $\color{#2D4339}\text{(2024)}$
+$\color{#B47964}\text{Scary}$ $\color{#926C59}\text{Stories}$ $\color{#715E4F}\text{to Tell}$ $\color{#4F5144}\text{in the}$ $\color{#2D4339}\text{Dark}$
 
 <br><br>
 
