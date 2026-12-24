@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="400" height="400" alt="IMG_2104" src="https://github.com/user-attachments/assets/e7e41bbc-9dd0-4305-9741-97fa705f3bea" />
@@ -61,3 +60,4 @@ ${{\color{#2D4339}\texttt{him}}}$
 </details>
 
 </div>
+
