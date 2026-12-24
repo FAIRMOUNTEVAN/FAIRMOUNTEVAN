@@ -5,7 +5,7 @@
 <p>
 
 ${{\color{#B47964}\texttt{he}}}$ ${{\color{#715E4F}\texttt{/}}}$ ${{\color{#2D4339}\texttt{him}}}$ <br>
-${{\color{#B47964}\texttt{8}}}$${{\color{#2D4339}\texttt{teen}}}$ <br><br>
+${\color{#B47964}\texttt{8}\color{#2D4339}\texttt{teen}}$ <br><br>
 ${{\color{#B47964}\texttt{Calvin,}}}$ ${{\color{#926C59}\texttt{Simon,}}}$ ${{\color{#715E4F}\texttt{or}}}$ ${{\color{#2D4339}\texttt{Tate}}}$
 
 </p>
