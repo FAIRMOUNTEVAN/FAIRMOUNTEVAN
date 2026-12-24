@@ -4,9 +4,9 @@
 
 <p>
 
-${{\color{#B47964}\texttt{he}}}$
-${{\color{#715E4F}\texttt{/}}}$
-${{\color{#2D4339}\texttt{him}}}$
+${{\color{#B47964}\texttt{he}}}$ ${{\color{#715E4F}\texttt{/}}}$ ${{\color{#2D4339}\texttt{him}}}$ <br>
+${{\color{#B47964}\texttt{8}}}$${{\color{#2D4339}\texttt{teen}}}$ <br><br>
+${{\color{#B47964}\texttt{iwec:}}}$ ${{\color{#926C59}\texttt{Calvin'}}}$ ${{\color{#715E4F}\texttt{Simon'}}}$ ${{\color{#4F5144}\texttt{or}}}$ ${{\color{#2D4339}\texttt{Tate}}}$
 
 </p>
 
