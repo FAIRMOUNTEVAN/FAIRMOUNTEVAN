@@ -11,12 +11,12 @@ ${\color{#B47964}\texttt{he}}$ ${\color{#715E4F}\texttt{/}}$ ${\color{#2D4339}\t
 <br>
 
 <details>
-<summary>BYI</summary>
+<summary><img src="https://shields.io" alt="BYI" /></summary>
 
 <br>
 
 <details>
-<summary>important things</summary>
+<summary><img src="https://shields.io" alt="important" /><img src="https://shields.io" alt="things" /></summary>
 
 <br>
 
@@ -39,7 +39,7 @@ $\color{#B47964}\text{just how I}$ $\color{#2D4339}\text{prefer to handle things
 <br>
 
 <details>
-<summary>interests</summary>
+<summary><img src="https://shields.io" alt="interests" /></summary>
 
 <br>
 
