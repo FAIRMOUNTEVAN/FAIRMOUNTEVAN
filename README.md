@@ -25,7 +25,7 @@ $\color{#B47964}\text{BYI}$
 <details>
 <summary>
 
-$\color{#B47964}\text{important}$ $\color{#2D4339}\text{things}$
+$\color{#B47964}\text{read}$ $\color{#2D4339}\text{this}$
 
 </summary>
 
