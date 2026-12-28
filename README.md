@@ -32,7 +32,7 @@ $\color{#B47964}\text{important}$ $\color{#2D4339}\text{things}$
 <br>
 
 $\color{#B47964}\text{A little word}$ $\color{#926C59}\text{from yours truly.}$ $\color{#715E4F}\text{I don't intentionally}$ $\color{#4F5144}\text{try to be}$ $\color{#2D4339}\text{rude, but I}$ <br>
-$\color{#B47964}\text{can be an}$ $\color{#926C59}\text{asshole sometimes.}$ $\color{#715E4F}\text{Just don't assume}$ $\color{#4F5144}\text{you know me}$ $\color{#2D4339}\text{after a few}$ <br>
+$\color{#B47964}\text{can be an}$ $\color{#926C59}\text{asshole sometimes.}$ $\color{#715E4F}\text{don't assume}$ $\color{#4F5144}\text{you know me}$ $\color{#2D4339}\text{after a few}$ <br>
 $\color{#B47964}\text{interactions. I'm}$ $\color{#926C59}\text{probably not going}$ $\color{#715E4F}\text{to go out}$ $\color{#4F5144}\text{of my way}$ $\color{#2D4339}\text{to talk to}$ <br>
 $\color{#B47964}\text{people I've}$ $\color{#926C59}\text{never met, since}$ $\color{#715E4F}\text{I usually prefer}$ $\color{#4F5144}\text{hanging around}$ $\color{#2D4339}\text{with my friends}$ <br>
 $\color{#B47964}\text{or just keeping}$ $\color{#926C59}\text{to myself. Whether}$ $\color{#715E4F}\text{you decide to}$ $\color{#4F5144}\text{interact with me}$ $\color{#2D4339}\text{is entirely up}$ <br>
