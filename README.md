@@ -40,7 +40,7 @@ $\color{#B47964}\text{keeping to myself.}$ $\color{#926C59}\text{Whether you dec
 $\color{#B47964}\text{If we get}$ $\color{#926C59}\text{along, cool! If}$ $\color{#715E4F}\text{not, oh well.}$ $\color{#4F5144}\text{I take a}$ $\color{#2D4339}\text{while to respond,}$ <br>
 $\color{#B47964}\text{and I'm hardly}$ $\color{#926C59}\text{ever active in-game.}$ $\color{#715E4F}\text{I'd highly recommend}$ $\color{#4F5144}\text{particularly sensitive people}$ $\color{#2D4339}\text{interact with}$ <br>
 $\color{#B47964}\text{me with caution.}$ $\color{#926C59}\text{I block freely,}$ $\color{#715E4F}\text{and I don't}$ $\color{#4F5144}\text{feel the need}$ $\color{#2D4339}\text{to explain}$ <br>
-$\color{#B47964}\text{myself when I}$ $\color{#926C59}\text{do. I don't}$ $\color{#715E4F}\text{really see the}$ $\color{#4F5144}\text{point in a}$ $\color{#2D4339}\text{"DNI" list.}$ <br>
+$\color{#B47964}\text{myself when I}$ $\color{#926C59}\text{do. I don't}$ $\color{#715E4F}\text{really see the}$ $\color{#4F5144}\text{point in a}$ $\color{#2D4339}\text{"DNI" list it's bullshit.}$ <br>
 $\color{#B47964}\text{If I don't}$ $\color{#926C59}\text{like you,}$ $\color{#715E4F}\text{I'll just}$ $\color{#2D4339}\text{block you.}$
 
 <br><br>
