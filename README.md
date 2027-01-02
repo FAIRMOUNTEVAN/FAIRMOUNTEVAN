@@ -1,8 +1,7 @@
+
 <div align="center">
 
 <img width="400" height="400" alt="IMG_2104" src="https://github.com/user-attachments/assets/e5bae8ce-ab2a-45ea-aef8-5817e616a9ab" />
-
-
 
 <p>
 
@@ -26,22 +25,19 @@ $\color{#B47964}\text{BYI}$
 <details>
 <summary>
 
-$\color{#B47964}\text{read}$ $\color{#2D4339}\text{this}$
+$\color{#B47964}\text{information}$
 
 </summary>
 
 <br>
 
-$\color{#B47964}\text{A little word}$ $\color{#926C59}\text{from yours truly!}$ $\color{#715E4F}\text{I'm rude at}$ $\color{#4F5144}\text{times and a}$ $\color{#2D4339}\text{bit of an}$ <br>
-$\color{#B47964}\text{asshole. I have}$ $\color{#926C59}\text{horrible mood swings,}$ $\color{#715E4F}\text{so don't take}$ $\color{#4F5144}\text{everything personally.}$ $\color{#2D4339}\text{Don't go}$ <br>
-$\color{#B47964}\text{assuming you know}$ $\color{#926C59}\text{me after one}$ $\color{#715E4F}\text{interaction, either. I}$ $\color{#4F5144}\text{most likely won't}$ $\color{#2D4339}\text{talk to you}$ <br>
-$\color{#B47964}\text{first. I don't}$ $\color{#926C59}\text{really interact with}$ $\color{#715E4F}\text{people often, preferably}$ $\color{#4F5144}\text{sticking with my}$ $\color{#2D4339}\text{friends or}$ <br>
-$\color{#B47964}\text{keeping to myself.}$ $\color{#926C59}\text{Whether you decide}$ $\color{#715E4F}\text{to interact with}$ $\color{#4F5144}\text{me is entirely}$ $\color{#2D4339}\text{up to you.}$ <br>
-$\color{#B47964}\text{If we get}$ $\color{#926C59}\text{along, cool! If}$ $\color{#715E4F}\text{not, oh well.}$ $\color{#4F5144}\text{I take a}$ $\color{#2D4339}\text{while to respond,}$ <br>
-$\color{#B47964}\text{and I'm hardly}$ $\color{#926C59}\text{ever active in-game.}$ $\color{#715E4F}\text{I'd highly recommend}$ $\color{#4F5144}\text{particularly sensitive people}$ $\color{#2D4339}\text{interact with}$ <br>
-$\color{#B47964}\text{me with caution.}$ $\color{#926C59}\text{I block freely,}$ $\color{#715E4F}\text{and I don't}$ $\color{#4F5144}\text{feel the need}$ $\color{#2D4339}\text{to explain}$ <br>
-$\color{#B47964}\text{myself when I}$ $\color{#926C59}\text{do. I don't}$ $\color{#715E4F}\text{really see the}$ $\color{#4F5144}\text{point in a}$ $\color{#2D4339}\text{"DNI" list it's bullshit.}$ <br>
-$\color{#B47964}\text{If I don't}$ $\color{#926C59}\text{like you,}$ $\color{#715E4F}\text{I'll just}$ $\color{#2D4339}\text{block you.}$
+$\color{#B47964}\text{A little word}$ $\color{#926C59}\text{from yours truly!}$ $\color{#715E4F}\text{I'm incredibly}$ $\color{#4F5144}\text{paranoid pretty}$ $\color{#2D4339}\text{much all the time,}$ <br>
+$\color{#B47964}\text{and I have}$ $\color{#926C59}\text{horrible mood swings.}$ $\color{#715E4F}\text{I don't particularly}$ $\color{#4F5144}\text{enjoy talking to}$ $\color{#2D4339}\text{people, and I'm}$ <br>
+$\color{#B47964}\text{pretty rude at}$ $\color{#926C59}\text{times with a}$ $\color{#715E4F}\text{rather crude sense}$ $\color{#4F5144}\text{of humor. I}$ $\color{#2D4339}\text{probably won't}$ <br>
+$\color{#B47964}\text{talk to you}$ $\color{#926C59}\text{first, either. I}$ $\color{#715E4F}\text{prefer keeping to}$ $\color{#4F5144}\text{myself or sticking}$ $\color{#2D4339}\text{with my friends.}$ <br>
+$\color{#B47964}\text{Feel free to}$ $\color{#926C59}\text{interact with me}$ $\color{#715E4F}\text{if you want,}$ $\color{#4F5144}\text{but don't expect}$ $\color{#2D4339}\text{me to answer}$ <br>
+$\color{#B47964}\text{right away. I'm}$ $\color{#926C59}\text{usually offtab and}$ $\color{#715E4F}\text{can take a}$ $\color{#4F5144}\text{while to respond.}$ <br>
+$\color{#B47964}\text{I block freely,}$ $\color{#926C59}\text{so if I}$ $\color{#715E4F}\text{don't like you,}$ $\color{#2D4339}\text{you're getting blocked.}$
 
 <br><br>
 
