@@ -44,7 +44,7 @@ $\color{#2D4339}\text{I block freely,}$ $\color{#B47964}\text{so if I}$ $\color{
 <br><br>
 
 $\color{#B47964}\text{If you have}$ $\color{#926C59}\text{an issue with}$ $\color{#715E4F}\text{me, don't act}$ $\color{#4F5144}\text{like you actually}$ $\color{#2D4339}\text{want to be friends.}$ <br>
-$\color{#B47964}\text{Just say you}$ $\color{#926C59}\text{don't like me.}$ $\color{#715E4F}\text{I'm tired of}$ $\color{#4F5144}\text{SOMEpeople doing that}$ $\color{#2D4339}\text{shit when they clearly dislike me.}$
+$\color{#B47964}\text{Just say you}$ $\color{#926C59}\text{don't like me.}$ $\color{#715E4F}\text{I'm tired of}$ $\color{#4F5144}\text{SOME people doing that}$ $\color{#2D4339}\text{shit when they clearly dislike me.}$
 
 <br><br>
 
