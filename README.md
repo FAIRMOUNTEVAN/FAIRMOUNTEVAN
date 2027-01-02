@@ -34,17 +34,18 @@ $\color{#B47964}\text{information}$
 <br>
 
 $\color{#B47964}\text{A little word}$ $\color{#926C59}\text{from yours truly!}$ $\color{#715E4F}\text{I'm incredibly}$ $\color{#4F5144}\text{paranoid pretty}$ $\color{#2D4339}\text{much all the time,}$ <br>
-$\color{#B47964}\text{and I have}$ $\color{#926C59}\text{horrible mood swings.}$ $\color{#715E4F}\text{I don't particularly}$ $\color{#4F5144}\text{enjoy talking to}$ $\color{#2D4339}\text{people, and I'm}$ <br>
-$\color{#B47964}\text{pretty rude at}$ $\color{#926C59}\text{times with a}$ $\color{#715E4F}\text{rather crude sense}$ $\color{#4F5144}\text{of humor. I}$ $\color{#2D4339}\text{probably won't}$ <br>
-$\color{#B47964}\text{talk to you}$ $\color{#926C59}\text{first, either. I}$ $\color{#715E4F}\text{prefer keeping to}$ $\color{#4F5144}\text{myself or sticking}$ $\color{#2D4339}\text{with my friends.}$ <br>
-$\color{#B47964}\text{Feel free to}$ $\color{#926C59}\text{interact with me}$ $\color{#715E4F}\text{if you want,}$ $\color{#4F5144}\text{but don't expect}$ $\color{#2D4339}\text{me to answer}$ <br>
-$\color{#B47964}\text{right away. I'm}$ $\color{#926C59}\text{usually offtab and}$ $\color{#715E4F}\text{can take a}$ $\color{#4F5144}\text{while to respond.}$ <br>
-$\color{#B47964}\text{I block freely,}$ $\color{#926C59}\text{so if I}$ $\color{#715E4F}\text{don't like you,}$ $\color{#2D4339}\text{you're getting blocked.}$
+$\color{#B47964}\text{and I have}$ $\color{#926C59}\text{horrible mood swings}$ $\color{#715E4F}\text{and mental problems.}$ $\color{#4F5144}\text{I don't particularly}$ <br>
+$\color{#B47964}\text{enjoy talking to}$ $\color{#926C59}\text{people, and I'm}$ $\color{#715E4F}\text{pretty rude at}$ $\color{#4F5144}\text{times with a}$ $\color{#2D4339}\text{rather crude sense}$ <br>
+$\color{#B47964}\text{of humor, but}$ $\color{#926C59}\text{I promise I'm}$ $\color{#715E4F}\text{nice. I probably}$ $\color{#4F5144}\text{won't talk to}$ $\color{#2D4339}\text{you first, either.}$ <br>
+$\color{#B47964}\text{I prefer keeping}$ $\color{#926C59}\text{to myself or}$ $\color{#715E4F}\text{sticking with my}$ $\color{#4F5144}\text{friends. Feel free}$ $\color{#2D4339}\text{to interact with me}$ <br>
+$\color{#B47964}\text{if you want,}$ $\color{#926C59}\text{but don't expect}$ $\color{#715E4F}\text{me to answer}$ $\color{#4F5144}\text{right away. I'm}$ $\color{#2D4339}\text{usually offtab and}$ <br>
+$\color{#B47964}\text{can take a}$ $\color{#926C59}\text{while to respond.}$ $\color{#715E4F}\text{I block freely,}$ $\color{#4F5144}\text{so if I}$ $\color{#2D4339}\text{don't like you,}$ <br>
+$\color{#B47964}\text{you're getting blocked.}$
 
 <br><br>
 
-$\color{#B47964}\text{If you have}$ $\color{#926C59}\text{an issue with}$ $\color{#715E4F}\text{me, don't act}$ $\color{#4F5144}\text{like you want}$ $\color{#2D4339}\text{to be friends.}$ <br>
-$\color{#B47964}\text{Just say you}$ $\color{#926C59}\text{don't like me.}$ $\color{#715E4F}\text{I'm tired of}$ $\color{#2D4339}\text{people doing that.}$
+$\color{#B47964}\text{If you have}$ $\color{#926C59}\text{an issue with}$ $\color{#715E4F}\text{me, don't act}$ $\color{#4F5144}\text{like you actually}$ $\color{#2D4339}\text{want to be friends.}$ <br>
+$\color{#B47964}\text{Just say you}$ $\color{#926C59}\text{don't like me.}$ $\color{#715E4F}\text{I'm tired of}$ $\color{#4F5144}\text{people doing that}$ $\color{#2D4339}\text{shit when they clearly dislike me.}$
 
 <br><br>
 
