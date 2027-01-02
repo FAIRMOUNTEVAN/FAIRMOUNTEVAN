@@ -44,7 +44,7 @@ $\color{#2D4339}\text{I block freely,}$ $\color{#B47964}\text{so if I}$ $\color{
 <br><br>
 
 $\color{#B47964}\text{If you have}$ $\color{#926C59}\text{an issue with}$ $\color{#715E4F}\text{me, don't act}$ $\color{#4F5144}\text{like you actually}$ $\color{#2D4339}\text{want to be friends.}$ <br>
-$\color{#B47964}\text{Just say you}$ $\color{#926C59}\text{don't like me.}$ $\color{#715E4F}\text{I'm tired of}$ $\color{#4F5144}\text{people doing that}$ $\color{#2D4339}\text{shit when they clearly dislike me.}$
+$\color{#B47964}\text{Just say you}$ $\color{#926C59}\text{don't like me.}$ $\color{#715E4F}\text{I'm tired of}$ $\color{#4F5144}\text{SOMEpeople doing that}$ $\color{#2D4339}\text{shit when they clearly dislike me.}$
 
 <br><br>
 
@@ -82,25 +82,6 @@ $\color{#715E4F}\text{Every POSTAL Game}$ <br>
 $\color{#4F5144}\text{Hotline Miami}$ <br>
 $\color{#2D4339}\text{No, I'm Not a Human}$ <br>
 $\color{#B47964}\text{Resident Evil}$
-
-<br><br>
-
-</details>
-
-<br>
-
-<details>
-<summary>
-
-$\color{#B47964}\text{my discord}$
-
-</summary>
-
-<br>
-
-
-<img width="300" height="300" alt="IMG_2555" src="https://github.com/user-attachments/assets/2822813c-adef-4ddb-a17f-641703c378ba" />
-" />
 
 <br><br>
 
