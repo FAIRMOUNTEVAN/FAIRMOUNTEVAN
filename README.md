@@ -98,7 +98,8 @@ $\color{#B47964}\text{my discord}$
 
 <br>
 
-<img width="500" alt="My Discord" src="<img width="300" height="300" alt="IMG_2555" src="https://github.com/user-attachments/assets/2822813c-adef-4ddb-a17f-641703c378ba" />
+
+<img width="300" height="300" alt="IMG_2555" src="https://github.com/user-attachments/assets/2822813c-adef-4ddb-a17f-641703c378ba" />
 " />
 
 <br><br>
